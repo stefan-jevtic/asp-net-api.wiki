@@ -21,4 +21,5 @@ Rute koje ne zahtevaju slanje nikakvih parametara kao sto su npr: api/User, api/
 
 ### Kredencijali za logovanje
 admin - email: admin@admin.com, password: admin123
+
 user - email: user@user.com, password: user123
