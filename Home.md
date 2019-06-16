@@ -17,4 +17,4 @@ Projekat koristi mysql bazu. Nakon kloniranja projekta pokrenuti migracije a nak
 Rute koje ne zahtevaju slanje nikakvih parametara kao sto su npr: api/User, api/Wallet izvlace iz JWT tokena id usera i onda obavljaju akciju brisanja, listanja itd pa samim tim nije potrebno da se salje id usera. Prilikom logovanja u swaggeru neophodno je ukucati rec - Bearer i nakon toka zalepiti kljuc koji je server vratio, primer: Bearer aijsbdsoy772fh28gfeywuhg2e7. Parametri za email server se nalaze u appsettings.json u API projektu, podesiti odgovarajucu gmail adresu i password. Prilikom updatovanja nekih entiteta kao sto je informacije o korisniku, nije potrebno da se posalju svi podaci koji su izlistani u swaggeru ali se moraju obrisati oni koji se ne salju.
 
 ## Dijagram baze podataka
-![Dijagram](https://imgur.com/7zyXMj9)
+[Dijagram](https://imgur.com/7zyXMj9)
