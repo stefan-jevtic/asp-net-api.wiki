@@ -2,7 +2,7 @@
 ## Autor Stefan Jevtic 45/15 
 
 ### Tema projekta i opis
-Tema projekta je kupovina knjiga iz online biblioteke, projekat sadrzi dve aplikacije: API i WebApp. Projekat podrzava dve uloge sa korisnike, uloga admina i customera, ove dve uloge omogucavaju razlicite privilegije. WebApp sluzi kao admin panel i preko njega se vrse CRUD operacije nad entitetima nad kojim je to moguce i neophodno. API aplikacija ima siri spektar mogucnosti. API omogucava registraciju korisnika, logovanje preko JWT token.
+Tema projekta je kupovina knjiga iz online biblioteke, projekat sadrzi dve aplikacije: API i WebApp. Projekat podrzava dve uloge sa korisnike, uloga admina i customera, ove dve uloge omogucavaju razlicite privilegije. WebApp sluzi kao admin panel i preko njega se vrse CRUD operacije nad entitetima nad kojim je to moguce i neophodno. API aplikacija ima siri spektar mogucnosti. API omogucava registraciju korisnika, logovanje preko JWT tokena.
 
 Customer ima sledece mogucnosti: uplata novca na racun, proveravanje bilansa racuna, izlistavanje transakcija koje je obavio(transakcija ukljucuje: uplata novca na racun - Input, i kupovina knjiga submitovanjem korpe - Output), dodavanje knjiga u korpu, izlistavanje korpe, updatovanje kolicine knjiga u korpi, brisanja knjiga iz korpe i obavaljanje kupovine(submitovanje korpe i na taj nacin se kreira porudzbina a korpa se prazni), takodje korisnik moze da updatuje svoje podatke preko apija ili da obrise svoj nalog i omoguceno mu je slanje mejla.
 
